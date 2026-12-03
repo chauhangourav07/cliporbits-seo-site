@@ -35,6 +35,7 @@
 - [Does a YouTube promotion service need my password?](https://www.cliporbits.com/blog-does-a-youtube-promotion-service-need-your-password.html): No. A real promotion service never needs your password or a role on your channel; running your video as an ad only needs the video's public link.
 - [In-stream vs in-feed YouTube ads, which one grows a channel?](https://www.cliporbits.com/blog-youtube-in-stream-vs-in-feed-ads.html): Neither wins on its own. In-stream ads play your video to someone watching something else, so they buy attention; in-feed ads show your thumbnail in the feed or in search, so they buy a click from someone who chose you. Pick the format by what you want the viewer to do next.
 - [Why did my bought YouTube views disappear?](https://www.cliporbits.com/blog-why-bought-youtube-views-disappear.html): YouTube took them back. It counts views first and checks them after, and traffic it finds artificial isn't counted, so bought views climb when the seller delivers and drop when YouTube's checks catch up.
+- [Do viewers from YouTube ads actually subscribe?](https://www.cliporbits.com/blog-do-youtube-ad-viewers-subscribe.html): Yes, some do, and they're real people; YouTube calls Promote subscribers legitimate, but only a small share of ad viewers subscribe (about one in 490 on one ClipOrbits campaign), and ad subscribers don't count toward the Partner Program.
 
 ## Trust & policies
 
