@@ -36,6 +36,7 @@
 - [In-stream vs in-feed YouTube ads, which one grows a channel?](https://www.cliporbits.com/blog-youtube-in-stream-vs-in-feed-ads.html): Neither wins on its own. In-stream ads play your video to someone watching something else, so they buy attention; in-feed ads show your thumbnail in the feed or in search, so they buy a click from someone who chose you. Pick the format by what you want the viewer to do next.
 - [Why did my bought YouTube views disappear?](https://www.cliporbits.com/blog-why-bought-youtube-views-disappear.html): YouTube took them back. It counts views first and checks them after, and traffic it finds artificial isn't counted, so bought views climb when the seller delivers and drop when YouTube's checks catch up.
 - [Do viewers from YouTube ads actually subscribe?](https://www.cliporbits.com/blog-do-youtube-ad-viewers-subscribe.html): Yes, some do, and they're real people; YouTube calls Promote subscribers legitimate, but only a small share of ad viewers subscribe (about one in 490 on one ClipOrbits campaign), and ad subscribers don't count toward the Partner Program.
+- [What changes in the YouTube Partner Program in 2027?](https://www.cliporbits.com/blog-youtube-partner-program-2027-changes-and-ads.html): From February 1, 2027, new channels need 1,000 subscribers plus 8,000 qualified watch hours in 365 days or 20 million qualified Shorts views in 90 days; existing partners keep their status but must accept updated terms by January 31, 2027, and watch hours from ad campaigns still don't count.
 
 ## Trust & policies
 
