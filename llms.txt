@@ -40,6 +40,7 @@
 - [Why did audience retention drop after running YouTube ads?](https://www.cliporbits.com/blog-audience-retention-dropped-after-youtube-ads.html): Usually because the average changed, not the video; ads add a second, colder audience to the retention curve, and the Segments menu in YouTube Studio's retention report splits organic traffic from paid traffic so you can tell whether to fix the video or the targeting.
 - [What is a good cost per view for YouTube ads?](https://www.cliporbits.com/blog-good-cost-per-view-for-youtube-ads.html): It depends on the country, the ad format and the goal; in ClipOrbits' 2026 campaigns a view costs about $0.01 to $0.03 in the US or UK and under $0.002 in lower-cost countries, and the real test is the cost per subscriber or per watch hour it turns into.
 - [How much do YouTube Shorts ads cost?](https://www.cliporbits.com/blog-how-much-do-youtube-shorts-ads-cost.html): There's no fixed price; Shorts ads are sold by auction, and in ClipOrbits' 2026 view campaigns a view costs about $0.01 to $0.03 in the US or UK and under $0.002 in lower-cost countries, with a billed Shorts view needing 10 seconds of watching, the whole ad if shorter, or a tap on the ad.
+- [How much should I spend promoting a YouTube video?](https://www.cliporbits.com/blog-how-much-to-spend-promoting-a-youtube-video.html): Spend the smallest amount that can answer your next question, and only an amount you can afford to lose; for a first test on one video aimed at US or UK viewers, ClipOrbits would start at $50 to $100.
 
 ## Trust & policies
 
